@@ -4,6 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Louis Groussin, étudiant en BTS SIO option SISR, orienté cybersécurité, systèmes et réseaux. Missions en entreprise, projets et veille technologique.">
+    <meta property="og:title" content="Louis Groussin - Portfolio">
+    <meta property="og:description" content="Étudiant BTS SIO SISR orienté cybersécurité : VPN, Microsoft 365, durcissement Linux, sécurité IT/OT.">
+    <meta property="og:image" content="image/Louis.jpeg">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <link rel="stylesheet" href="style.css">
     <title>Louis Groussin - Portfolio</title>
@@ -12,303 +16,377 @@
 <body>
     <header class="header">
         <a href="#home" class="logo">Louis Groussin</a>
-        <i class='bx bx-menu' id="menu-icon"></i>
+        <i class='bx bx-menu' id="menu-icon" aria-label="Ouvrir le menu"></i>
 
         <nav class="navbar">
             <a href="#home">Accueil</a>
             <a href="#about">À propos</a>
             <a href="#timeline">Parcours</a>
-            <a href="#bts-sio">BTS SIO</a>
             <a href="#skills">Compétences</a>
-            <a href="#company">Entreprises</a>
-            <a href="#exams">Examens</a>
+            <a href="#missions">Missions</a>
             <a href="#projects">Projets</a>
-            <a href="#Technology-Watch">Veille</a>
+            <a href="#veille">Veille</a>
+            <a href="#bts-sio">BTS SIO</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
+    <!-- ACCUEIL -->
     <section class="home" id="home">
         <div class="home-img">
-            <img src="image/Louis.jpeg" alt="Image de Profil de Louis Groussin">
+            <img src="image/Louis.jpeg" alt="Photo de Louis Groussin">
         </div>
         <div class="home-content">
             <h3>Bonjour, je suis</h3>
             <h1>Louis Groussin</h1>
-            <h3>  <span class="multiple-text">Étudiant en Informatique</span></h3>
-            
-            <p>Étudiant en Bachelor Informatique (filière BTS SIO), j'effectue actuellement mon alternance au sein de l'entreprise Maclane </p>
+            <h3><span class="multiple-text">Technicien systèmes &amp; réseaux, orienté cybersécurité</span></h3>
+
+            <p>Étudiant en <strong>BTS SIO option SISR</strong> à l'AURLOM Paris, avec un an d'expérience en alternance chez un infogérant (MSP). Je recherche une <strong>alternance en cybersécurité, systèmes et réseaux</strong> en Île-de-France.</p>
 
             <div class="social-media">
-                <a href="https://www.linkedin.com/in/louis-groussin-192443303/" target="_blank" title="Mon Profil LinkedIn"><i class="bx bxl-linkedin"></i></a>
-                <a href="https://github.com/Louisgroussin7" target="_blank" title="Mon Profil GitHub"><i class="bx bxl-github"></i></a>
+                <a href="https://www.linkedin.com/in/louis-groussin-192443303/" target="_blank" rel="noopener" title="Mon profil LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://github.com/Louisgroussin7" target="_blank" rel="noopener" title="Mon profil GitHub"><i class="bx bxl-github"></i></a>
             </div>
-           <div class="btn-group">
-                <a href="image/cv.pdf" target="_blank" class="btn">Télécharger mon CV</a>
-                <a href="image/tableau Louis3.pdf" target="_blank" class="btn">Tableau de Synthèse E5</a>
+            <div class="btn-group">
+                <a href="image/cv.pdf" target="_blank" rel="noopener" class="btn">Télécharger mon CV</a>
+                <a href="image/tableau Louis3.pdf" target="_blank" rel="noopener" class="btn btn-outline">Tableau de synthèse E5</a>
             </div>
         </div>
     </section>
 
+    <!-- À PROPOS -->
     <section class="about" id="about">
         <div class="about-content">
-            <h2 class="heading">À propos de <span>Moi</span></h2>
-            <h3>Je suis un <span>Passionné d'Informatique</span></h3>
+            <h2 class="heading">À propos de <span>moi</span></h2>
+            <h3>Passionné de <span>réseaux et de sécurité</span></h3>
             <p>
-                Je m'appelle Louis Groussin, j'ai 21 ans et je suis passionné par l'informatique, les réseaux et les systèmes. 
-                
-                Fort de mon expérience en tant que Technicien Informatique en alternance chez Maclane, j'ai appris à gérer les priorités du ticketing tout en respectant les procédures de maintenance préventive. 
-                
-                Doté d'un bon relationnel, ma pédagogie développée en tant que coach de handball (SF) est un atout majeur pour le support utilisateur. Je suis autonome, rigoureux et entièrement mobile (Permis B et véhicule personnel).
+                J'ai 22 ans et je me spécialise dans l'administration des systèmes et réseaux, avec un objectif clair : la cybersécurité.
             </p>
-            <a href="#timeline" class="btn">Mon Parcours Académique</a>
+            <p>
+                Pendant mon alternance chez <strong>Mac Lane Communications</strong>, un infogérant qui gère une trentaine d'entreprises clientes, j'ai travaillé sur des sujets concrets : tunnels VPN WireGuard multi-sites, sécurisation des accès Microsoft 365, audits automatisés en PowerShell et support utilisateur.
+            </p>
+            <p>
+                En parallèle, je développe <strong>OT-Gate</strong>, une passerelle de sécurité entre réseaux informatiques et industriels sur une Debian durcie. Coach de handball, j'ai l'habitude d'expliquer simplement et de travailler en équipe. Autonome, rigoureux et mobile (permis B et véhicule).
+            </p>
+            <a href="#missions" class="btn">Voir mes missions</a>
         </div>
 
         <div class="about-img">
-            <img src="image/Louis.jpeg" alt="Photo À propos">
+            <img src="image/Louis.jpeg" alt="Portrait de Louis Groussin">
         </div>
     </section>
 
+    <!-- PARCOURS -->
     <section class="timeline" id="timeline">
-        <h2 class="heading">Mon <span>Parcours</span></h2>
+        <h2 class="heading">Mon <span>parcours</span></h2>
         <div class="timeline-container">
 
             <div class="timeline-item">
                 <h3>Septembre 2025 - Juin 2027</h3>
-                <h4>BTS SIO</h4>
-                <span>AURLOM PARIS</span>
-                <p>Préparation du BTS SIO avec une spécialisation sur les réseaux Cisco et les machines virtuelles Linux.</p>
+                <h4>BTS SIO, option SISR</h4>
+                <span>AURLOM, Paris</span>
+                <p>Solutions d'infrastructure, systèmes et réseaux : réseaux Cisco, Windows Server, Linux, virtualisation et cybersécurité.</p>
             </div>
 
             <div class="timeline-item">
-                <h3>Depuis Septembre 2025</h3>
-                <h4>Technicien Informatique (Alternance)</h4>
-                <span>Maclane, Médan</span>
-                <p>Support utilisateur, gestion du Ticketing via GLPI. Préparation, configuration et déploiement de postes clients. Diagnostic de pannes matérielles et maintenance préventive.</p>
+                <h3>Septembre 2025 - Octobre 2026</h3>
+                <h4>Technicien systèmes &amp; réseaux (alternance)</h4>
+                <span>Mac Lane Communications, Médan</span>
+                <p>Infogérance d'une trentaine de clients : VPN WireGuard, administration Microsoft 365, DNS, scripts PowerShell, support N1/N2 via GLPI.</p>
             </div>
 
             <div class="timeline-item">
                 <h3>Juin 2024 - Juillet 2024</h3>
-                <h4>Admin. Infrastructures et Data Center (Stage)</h4>
+                <h4>Admin. infrastructures et datacenter (stage)</h4>
                 <span>TD SYNNEX, Courbevoie</span>
-                <p>Administration système sous environnement Windows. Maintenance préventive et curative du parc serveurs.</p>
+                <p>Administration système sous Windows. Maintenance préventive et curative du parc serveurs.</p>
             </div>
 
             <div class="timeline-item">
                 <h3>2023 - Mars 2025</h3>
                 <h4>Bachelor Informatique</h4>
-                <span>ESGI Paris 12</span>
-                <p>Formation approfondie incluant les réseaux Cisco, SQL, l'algorithmique, Java et PHP.</p>
+                <span>ESGI, Paris 12</span>
+                <p>Réseaux Cisco, SQL, algorithmique, Java et PHP.</p>
             </div>
 
             <div class="timeline-item">
                 <h3>2021 - 2023</h3>
                 <h4>Baccalauréat STI2D</h4>
                 <span>Lycée Charles de Gaulle, Poissy</span>
-                <p>Option Innovation Technologique et Éco-conception.</p>
+                <p>Option Innovation technologique et éco-conception.</p>
             </div>
 
         </div>
     </section>
 
-    <section class="bts-sio" id="bts-sio">
-        <h2 class="heading">Présentation du <span>BTS SIO</span></h2>
-        <div class="bts-container">
-            <div class="bts-card main-card">
-                <h3>Qu'est-ce que le BTS SIO ?</h3>
-                <p>Le BTS SIO (Services Informatiques aux Organisations) est un diplôme d'État sur deux ans. Il forme des professionnels capables de gérer et développer des systèmes d'information pour les entreprises.</p>
-                <p>La formation combine théorie et projets pratiques en administration système, réseaux, développement et cybersécurité.</p>
-            </div>
-
-            <div class="bts-card">
-                <h3>Option SLAM</h3>
-                <p>SLAM signifie "Solutions Logicielles et Applications Métiers". Cette spécialisation se concentre sur le développement logiciel.</p>
-                <p>Les étudiants apprennent à concevoir, développer, tester et maintenir des applications (développement web, bases de données).</p>
-            </div>
-
-            <div class="bts-card">
-                <h3>Option SISR (Mon choix)</h3>
-                <p>SISR signifie "Solutions d'Infrastructure, Systèmes et Réseaux". Cette spécialisation se concentre sur l'installation, l'administration et la sécurité.</p>
-                <p>Idéal pour devenir administrateur système ou technicien réseau, responsable de la maintenance du système d'information.</p>
-            </div>
-        </div>
-    </section>
-
+    <!-- COMPÉTENCES -->
     <section class="skills" id="skills">
-        <h2 class="heading">Mes <span>Compétences</span></h2>
+        <h2 class="heading">Mes <span>compétences</span></h2>
         <div class="skills-container">
 
             <div class="skills-card">
                 <i class='bx bx-network-chart'></i>
-                <h3>Réseaux & Systèmes</h3>
-                <p>Configuration d'équipements <strong>Cisco</strong>, gestion de parcs serveurs <strong>(Windows/Linux)</strong>. Administration sous <strong>Linux (Kali, Debian)</strong> et protocoles <strong>Samba</strong>.</p>
+                <h3>Systèmes &amp; réseaux</h3>
+                <div class="tags">
+                    <span>Cisco</span><span>VLAN / inter-VLAN</span><span>IPv6</span><span>DNS</span><span>Windows Server 2019</span><span>Debian</span><span>Samba</span><span>iDRAC (Dell)</span>
+                </div>
+            </div>
+
+            <div class="skills-card">
+                <i class='bx bx-shield-quarter'></i>
+                <h3>Cybersécurité</h3>
+                <div class="tags">
+                    <span>VPN WireGuard</span><span>Durcissement Linux</span><span>Guides ANSSI / CIS</span><span>Lynis</span><span>MFA / passkeys</span><span>Accès conditionnel</span><span>OSINT</span><span>Kali / Parrot OS</span>
+                </div>
+            </div>
+
+            <div class="skills-card">
+                <i class='bx bx-cloud'></i>
+                <h3>Microsoft 365 &amp; cloud</h3>
+                <div class="tags">
+                    <span>Exchange Online</span><span>Entra ID</span><span>Migration de messagerie</span><span>OAuth Azure</span><span>Gestion multi-tenants</span>
+                </div>
+            </div>
+
+            <div class="skills-card">
+                <i class='bx bx-terminal'></i>
+                <h3>Automatisation</h3>
+                <div class="tags">
+                    <span>PowerShell</span><span>Bash</span><span>Ansible (en cours)</span><span>Git / GitHub</span><span>API Anthropic</span>
+                </div>
+            </div>
+
+            <div class="skills-card">
+                <i class='bx bx-support'></i>
+                <h3>Support &amp; matériel</h3>
+                <div class="tags">
+                    <span>GLPI</span><span>VMware</span><span>Déploiement de postes</span><span>Diagnostic matériel</span><span>Raspberry Pi</span>
+                </div>
             </div>
 
             <div class="skills-card">
                 <i class='bx bx-code-alt'></i>
                 <h3>Développement</h3>
-                <p>Maîtrise de langages de programmation et technologies web incluant <strong>HTML, CSS, PHP, JS, Langage C, Java et SQL</strong>.</p>
-            </div>
-
-            <div class="skills-card">
-                <i class='bx bx-support'></i>
-                <h3>Support IT</h3>
-                <p>Virtualisation via <strong>VMware</strong>. Support utilisateur, préparation des postes et gestion des incidents via le système de ticketing <strong>GLPI</strong>.</p>
-            </div>
-
-            <div class="skills-card">
-                <i class='bx bx-chip'></i>
-                <h3>Hardware</h3>
-                <p>Connaissances en <strong>Raspberry Pi</strong> et en <strong>Électronique appliquée</strong>. Diagnostic précis de pannes matérielles.</p>
-            </div>
-
-            <div class="skills-card">
-                <i class='bx bx-world'></i>
-                <h3>Langues & Atouts</h3>
-                <p><strong>Anglais :</strong> Intermédiaire<br><strong>Espagnol :</strong> Intermédiaire<br>Atouts : Autonomie, Rigueur, Pédagogie (Coach Handball SF).</p>
+                <div class="tags">
+                    <span>HTML / CSS / JS</span><span>PHP</span><span>SQL</span><span>Java</span><span>C</span>
+                </div>
             </div>
 
         </div>
+        <p class="skills-langs"><strong>Langues :</strong> anglais et espagnol (niveau intermédiaire)</p>
     </section>
 
-    <section class="company" id="company">
+    <!-- MISSIONS -->
+    <section class="missions" id="missions">
+        <h2 class="heading">Missions <span>en entreprise</span></h2>
+        <p class="section-intro">Réalisées en alternance chez Mac Lane Communications (infogérance). Les noms des clients ne sont pas cités par confidentialité.</p>
+        <div class="missions-container">
 
-        <h2 class="heading">Entreprises <span>Maclane</span></h2>
-        <div class="company-container">
-
-            <div class="company-card">
-                <i class='bx bx-network-chart'></i>
-                <h3>Infrastructures Réseaux</h3>
-                <h4>Missions</h4>
-                <p>Je souhaite participer à la configuration de routeurs, commutateurs et à la maintenance d'infrastructures réseaux d'entreprise.</p>
-                <h4>Compétences visées</h4>
-                <ul>
-                    <li>Configuration avancée de réseaux</li>
-                    <li>Monitoring d'infrastructure</li>
-                    <li>Travail en équipe professionnelle</li>
-                </ul>
+            <div class="mission-card">
+                <i class='bx bx-lock-alt'></i>
+                <h3>Infrastructure VPN WireGuard multi-sites</h3>
+                <p>Configuration de tunnels WireGuard pour une dizaine de sites clients, règles de redirection de ports, sécurisation des accès bureau à distance (RDP) et diagnostic des échecs de connexion.</p>
+                <div class="tags"><span>WireGuard</span><span>RDP</span><span>Réseau</span></div>
             </div>
 
-            <div class="company-card">
-                <i class='bx bx-shield-quarter'></i>
-                <h3>Cybersécurité</h3>
-                <h4>Missions</h4>
-                <p>Apprendre comment détecter les cybermenaces et protéger les réseaux contre les attaques externes et internes.</p>
-                <h4>Compétences visées</h4>
-                <ul>
-                    <li>Détection des menaces</li>
-                    <li>Analyse de la sécurité réseau</li>
-                    <li>Réponse aux incidents de sécurité</li>
-                </ul>
+            <div class="mission-card">
+                <i class='bx bx-search-alt'></i>
+                <h3>Audit Exchange sur ~33 tenants Microsoft 365</h3>
+                <p>Audit à grande échelle de l'usage d'EWS sur l'ensemble des clients, automatisé par un script PowerShell piloté par une liste de tenants.</p>
+                <div class="tags"><span>PowerShell</span><span>Exchange Online</span><span>Audit</span></div>
             </div>
 
-            <div class="company-card">
+            <div class="mission-card">
+                <i class='bx bx-bar-chart-alt-2'></i>
+                <h3>Outil d'audit des connexions RDP</h3>
+                <p>Création d'un widget PowerShell qui classe les connexions bureau à distance sur 13 sites clients, pour repérer les accès à risque.</p>
+                <div class="tags"><span>PowerShell</span><span>Supervision</span><span>Sécurité</span></div>
+            </div>
+
+            <div class="mission-card">
+                <i class='bx bx-key'></i>
+                <h3>Sécurisation des accès Microsoft 365</h3>
+                <p>Mise en place de règles d'accès conditionnel et d'emplacements nommés, déploiement de Microsoft Authenticator et des passkeys.</p>
+                <div class="tags"><span>Entra ID</span><span>MFA</span><span>Accès conditionnel</span></div>
+            </div>
+
+            <div class="mission-card">
+                <i class='bx bx-envelope'></i>
+                <h3>Migration de messagerie et DNS</h3>
+                <p>Migration de boîtes mail d'OVH vers Microsoft 365, configuration des zones DNS, et envoi d'emails sécurisé d'un site WordPress via OAuth Azure.</p>
+                <div class="tags"><span>OVH</span><span>DNS</span><span>OAuth</span></div>
+            </div>
+
+            <div class="mission-card">
                 <i class='bx bx-server'></i>
-                <h3>Services Cloud & IT</h3>
-                <h4>Missions </h4>
-                <p>Travailler sur le déploiement d'infrastructures cloud, l'administration système à grande échelle et la virtualisation.</p>
-                <h4>Compétences visées</h4>
-                <ul>
-                    <li>Administration système avancée</li>
-                    <li>Technologies de virtualisation</li>
-                    <li>Opérations IT en entreprise</li>
-                </ul>
+                <h3>Serveurs et support</h3>
+                <p>Configuration de l'iDRAC9 d'un serveur Dell PowerEdge R640, dépannage à distance (RDP, PowerShell), gestion des tickets sur GLPI et documents d'intervention.</p>
+                <div class="tags"><span>Dell iDRAC</span><span>GLPI</span><span>Support</span></div>
             </div>
+
         </div>
     </section>
 
-    <section class="exams" id="exams">
-        <h2 class="heading">BTS SIO - <span>Examens</span></h2>
-        <div class="exams-container">
-            <p>Le <strong>BTS SIO</strong> est évalué par une combinaison de contrôles continus et d'examens finaux à la fin des deux années.</p>
-            <h3>Détail des épreuves principales</h3>
-            <ul class="exam-list">
-                <li><strong>1. Gestion de Projet Informatique (E4)</strong> – Évaluation sur la gestion, la planification et la documentation de solutions.</li>
-                <li><strong>2. Administration Systèmes et Réseaux (E5)</strong> – Configuration, maintenance et dépannage d'infrastructures IT complexes.</li>
-                <li><strong>3. Cybersécurité (Spécifique SISR)</strong> – Connaissance approfondie de la sécurité réseau, pare-feu et gestion des accès.</li>
-                <li><strong>4. Support Technique (E6)</strong> – Assistance directe aux utilisateurs et résolution d'incidents techniques.</li>
-            </ul>
-        </div>
-    </section>
-
-    <section class="tech-watch" id="Technology-Watch">
-        <h2 class="heading">Veille <span>Technologique</span></h2>
-        <div class="tech-container">
-            
-            <div class="tech-card">
-                <i class='bx bx-shield-quarter'></i>
-                <h3>Cybersécurité</h3>
-                <p>Exploration des dernières tendances, de la détection des menaces par l'IA aux architectures zero-trust.</p>
-                <div class="tech-links">
-                    <a href="https://www.ssi.gouv.fr/" target="_blank">ANSSI</a>
-                    <a href="https://www.cert.ssi.gouv.fr/" target="_blank">CERT-FR</a>
-                </div>
-            </div>
-            
-            <div class="tech-card">
-                <i class='bx bx-robot'></i>
-                <h3>Intelligence Artificielle</h3>
-                <p>Suivi des technologies de machine learning, d'automatisation et de l'IA générative dans le domaine de l'IT.</p>
-                <div class="tech-links">
-                    <a href="https://openai.com/" target="_blank">OpenAI</a>
-                    <a href="https://huggingface.co/" target="_blank">Hugging Face</a>
-                </div>
-            </div>
-            
-            <div class="tech-card">
-                <i class='bx bx-server'></i>
-                <h3>Infrastructure IT</h3>
-                <p>Apprentissage du cloud computing moderne et déploiement d'environnements virtualisés hautement sécurisés.</p>
-                <div class="tech-links">
-                    <a href="https://aws.amazon.com/fr/" target="_blank">AWS</a>
-                    <a href="https://azure.microsoft.com/fr-fr/" target="_blank">Microsoft Azure</a>
-                </div>
-            </div>
-            
-        </div>
-    </section>
-
+    <!-- PROJETS -->
     <section class="projects" id="projects">
-        <h2 class="heading">Mes <span>Projets</span></h2>
+        <h2 class="heading">Mes <span>projets</span></h2>
         <div class="projects-container">
-            <div class="project-card">
-                <h3>Projet 1 : Serveur Linux</h3>
-                <p>Déploiement et configuration d'un serveur Debian avec des services Samba et gestion des droits utilisateurs stricts.</p>
+
+            <div class="project-card featured">
+                <span class="badge">Projet phare, en cours</span>
+                <h3>OT-Gate : passerelle de sécurité IT/OT</h3>
+                <p>Une passerelle qui sépare et protège un réseau industriel (automates, supervision) du réseau informatique de l'entreprise. Base Debian durcie selon les recommandations ANSSI et CIS, contrôlée avec Lynis, et déploiement automatisé avec Ansible.</p>
+                <div class="tags"><span>Debian</span><span>ANSSI / CIS</span><span>Lynis</span><span>Ansible</span><span>Sécurité OT</span></div>
             </div>
+
             <div class="project-card">
-                <h3>Projet 2 : Infrastructure Réseau</h3>
-                <p>Conception d'une topologie réseau sous Packet Tracer incluant la gestion des VLANs, le routage et la sécurité basique.</p>
+                <span class="badge">En cours</span>
+                <h3>Atlas : assistant IA personnel</h3>
+                <p>Assistant généraliste construit sur l'API d'Anthropic (modèle Claude Haiku), avec un budget d'utilisation plafonné pour maîtriser les coûts.</p>
+                <div class="tags"><span>API</span><span>IA générative</span><span>Maîtrise des coûts</span></div>
+            </div>
+
+            <div class="project-card">
+                <h3>Lab réseau Cisco</h3>
+                <p>Topologie avec VLAN, routage inter-VLAN et exercices de transition vers IPv6, sous Packet Tracer.</p>
+                <div class="tags"><span>Cisco</span><span>VLAN</span><span>IPv6</span></div>
+            </div>
+
+            <div class="project-card">
+                <h3>Services DNS et HTTPS</h3>
+                <p>Mise en place de services DNS et d'un site HTTPS sur Windows Server 2019 et Debian, avec gestion des certificats.</p>
+                <div class="tags"><span>Windows Server</span><span>Debian</span><span>TLS</span></div>
+            </div>
+
+            <div class="project-card">
+                <h3>Serveur de fichiers Linux</h3>
+                <p>Déploiement d'un serveur Debian avec Samba et une gestion stricte des droits utilisateurs.</p>
+                <div class="tags"><span>Debian</span><span>Samba</span><span>Droits</span></div>
+            </div>
+
+            <div class="project-card">
+                <h3>Reconnaissance OSINT (TP CEH)</h3>
+                <p>Collecte d'informations publiques sur une cible autorisée (footprinting) avec theHarvester sous Parrot OS, pour mesurer la surface d'attaque.</p>
+                <div class="tags"><span>Parrot OS</span><span>theHarvester</span><span>OSINT</span></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- VEILLE -->
+    <section class="veille" id="veille">
+        <h2 class="heading">Veille <span>technologique</span></h2>
+
+        <div class="veille-intro">
+            <h3>La cybersécurité des systèmes industriels (OT)</h3>
+            <p>Usines, réseaux d'eau ou d'énergie : les systèmes industriels sont de plus en plus connectés au réseau informatique de l'entreprise. Cette convergence IT/OT les expose à des attaques pour lesquelles ils n'ont pas été conçus.</p>
+            <p class="problematique"><strong>Problématique :</strong> comment protéger les systèmes industriels alors qu'ils s'ouvrent au réseau de l'entreprise et à Internet ?</p>
+        </div>
+
+        <div class="veille-container">
+            <div class="veille-card">
+                <i class='bx bx-error'></i>
+                <h3>Les menaces</h3>
+                <p>Rançongiciels qui débordent sur la production, attaques ciblant les automates et la supervision (SCADA), équipements anciens jamais mis à jour.</p>
+            </div>
+            <div class="veille-card">
+                <i class='bx bx-shield-alt-2'></i>
+                <h3>Les défenses</h3>
+                <p>Segmentation des réseaux, passerelles et zones démilitarisées entre IT et OT, durcissement des systèmes, sécurité dès la conception.</p>
+            </div>
+            <div class="veille-card">
+                <i class='bx bx-book-bookmark'></i>
+                <h3>Les normes</h3>
+                <p>Guides de l'ANSSI sur les systèmes industriels, norme IEC 62443 et référentiels CIS pour le durcissement.</p>
+            </div>
+            <div class="veille-card">
+                <i class='bx bx-landmark'></i>
+                <h3>La réglementation</h3>
+                <p>Transposition de la directive NIS2 en France (projet de loi Résilience) et Cyber Resilience Act européen, qui renforcent les obligations des entreprises.</p>
+            </div>
+        </div>
+
+        <div class="veille-sources">
+            <div class="sources-block">
+                <h3>Mes sources</h3>
+                <ul>
+                    <li><a href="https://cyber.gouv.fr/" target="_blank" rel="noopener">ANSSI</a> : guides et recommandations</li>
+                    <li><a href="https://www.cert.ssi.gouv.fr/" target="_blank" rel="noopener">CERT-FR</a> : alertes et avis de sécurité</li>
+                    <li><a href="https://www.cisa.gov/news-events/cybersecurity-advisories" target="_blank" rel="noopener">CISA</a> : bulletins sur les systèmes industriels</li>
+                    <li><a href="https://www.enisa.europa.eu/" target="_blank" rel="noopener">ENISA</a> : état de la menace en Europe</li>
+                    <li><a href="https://www.dragos.com/blog/" target="_blank" rel="noopener">Dragos</a> et <a href="https://claroty.com/team82" target="_blank" rel="noopener">Claroty Team82</a> : recherche spécialisée OT</li>
+                </ul>
+            </div>
+            <div class="sources-block">
+                <h3>Ma méthode</h3>
+                <ul>
+                    <li>Flux RSS regroupés dans un agrégateur (Feedly)</li>
+                    <li>Alertes Google sur « sécurité OT », « SCADA » et « NIS2 »</li>
+                    <li>Lecture hebdomadaire des avis du CERT-FR</li>
+                    <li>Mise en pratique dans mon projet OT-Gate</li>
+                </ul>
             </div>
         </div>
     </section>
 
+    <!-- BTS SIO -->
+    <section class="bts-sio" id="bts-sio">
+        <h2 class="heading">Le <span>BTS SIO</span></h2>
+        <div class="bts-container">
+            <div class="bts-card main-card">
+                <h3>Qu'est-ce que le BTS SIO ?</h3>
+                <p>Le BTS Services Informatiques aux Organisations est un diplôme d'État en deux ans. Il forme des professionnels capables de gérer et faire évoluer le système d'information des entreprises.</p>
+            </div>
+
+            <div class="bts-card">
+                <h3>Option SISR (mon choix)</h3>
+                <p>Solutions d'Infrastructure, Systèmes et Réseaux : installation, administration et sécurisation des serveurs, réseaux et services.</p>
+            </div>
+
+            <div class="bts-card">
+                <h3>Option SLAM</h3>
+                <p>Solutions Logicielles et Applications Métiers : conception et développement d'applications et de bases de données.</p>
+            </div>
+        </div>
+
+        <h3 class="sub-heading">Les épreuves professionnelles</h3>
+        <ul class="exam-list">
+            <li><strong>E5 : Support et mise à disposition de services informatiques</strong>Épreuve orale appuyée sur le portfolio et le tableau de synthèse des réalisations professionnelles.</li>
+            <li><strong>E6 : Administration des systèmes et des réseaux (option SISR)</strong>Épreuve pratique et orale sur la configuration et la sécurisation d'une infrastructure.</li>
+            <li><strong>Épreuves générales</strong>Culture générale, anglais, mathématiques pour l'informatique, culture économique, juridique et managériale.</li>
+        </ul>
+    </section>
+
+    <!-- CONTACT -->
     <section class="contact" id="contact">
-        <h2 class="heading">Me <span>Contacter</span></h2>
+        <h2 class="heading">Me <span>contacter</span></h2>
         <div class="contact-container">
-            
+
             <form id="contact-form" class="contact-form" action="https://formspree.io/f/xdawgqkl" method="POST">
                 <div class="form-row">
                     <input type="text" name="firstname" placeholder="Prénom" required>
                     <input type="text" name="lastname" placeholder="Nom" required>
                 </div>
-                <input type="email" name="email" placeholder="Adresse Email" required>
+                <input type="email" name="email" placeholder="Adresse email" required>
                 <input type="text" name="subject" placeholder="Sujet" required>
-                <textarea name="message" placeholder="Votre Message" rows="6" required></textarea>
+                <textarea name="message" placeholder="Votre message" rows="6" required></textarea>
                 <button type="submit" class="btn">Envoyer</button>
-                
-                <p id="form-status" style="margin-top: 15px; font-weight: 600;"></p>
+
+                <p id="form-status" role="status"></p>
             </form>
 
             <div class="contact-info">
-                <h3>Informations de Contact</h3>
-                <p><strong>Email:</strong> groussinlouis8@gmail.com</p>
-                <p><strong>Téléphone:</strong> 07 65 71 47 78</p>
-                <p><strong>Adresse:</strong> 78540 Vernouillet</p>
+                <p><strong>Email :</strong> groussinlouis8@gmail.com</p>
+                <p><strong>Secteur :</strong> Yvelines (78), mobile en Île-de-France</p>
             </div>
         </div>
     </section>
 
-    <script src="script.js"></script>
+    <footer class="footer">
+        <p>© 2026 Louis Groussin</p>
+    </footer>
+
+    <script src="js.js"></script>
 </body>
 
 </html>
